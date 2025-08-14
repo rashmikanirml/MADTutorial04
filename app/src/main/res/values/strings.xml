@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">1st application</string>
+    <string name="Name">Enter namr</string>
+    <string name="email">Enter Email</string>
+    <string name="Password">Enter password</string>
+    <string name="Re-password">1st application</string>
+
 </resources>
